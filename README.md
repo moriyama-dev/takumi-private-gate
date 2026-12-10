@@ -7,7 +7,7 @@ Built for diaries, internal tools, staging sites and client notes sites that sho
 ![PHP](https://img.shields.io/badge/PHP-7.4%2B-777BB4?style=flat&logo=php&logoColor=white)
 ![WordPress](https://img.shields.io/badge/WordPress-6.0%2B-21759B?style=flat&logo=wordpress&logoColor=white)
 ![License](https://img.shields.io/badge/License-GPLv2-blue?style=flat)
-![Version](https://img.shields.io/badge/version-1.2.4-green?style=flat)
+![Version](https://img.shields.io/badge/version-1.2.5-green?style=flat)
 
 Published on WordPress.org: <https://wordpress.org/plugins/takumi-private-gate/>
 
@@ -80,6 +80,7 @@ Add your own IP to the whitelist first if you are working from a fixed address.
 
 ## Changelog
 
+**1.2.5** — "Settings saved." message shows again after saving (lost when the screen got its own menu).
 **1.2.4** — Own item in the admin sidebar instead of an entry under Settings; unlock redirect follows the screen.
 **1.2.3** — 2FA could not be switched on or off from the profile screen; Application Password attempts now count toward the lockout; per-IP records expire.
 **1.2.2** — Removed bundled translation files; translation moved to translate.wordpress.org.

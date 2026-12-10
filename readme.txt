@@ -5,7 +5,7 @@ Tags: login, security, private, lockout, rest-api
 Requires at least: 6.0
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.2.4
+Stable tag: 1.2.5
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -91,6 +91,9 @@ Yes. If you network-activate the plugin, each site gets its own settings and log
 
 == Changelog ==
 
+= 1.2.5 =
+* Fixed: saving the settings showed no "Settings saved." message. WordPress prints that message only on screens under Settings, so it was lost when the screen moved to its own menu in 1.2.4. The settings themselves were always saved.
+
 = 1.2.4 =
 * Changed: the plugin's screen is now a top-level item in the admin sidebar instead of an entry under Settings. The lockout log lives on it, and shutting an attacker out should not mean hunting through the Settings flyout first.
 * Fixed: unlocking an IP redirected to the screen's old address, which no longer resolves.
@@ -123,6 +126,9 @@ Yes. If you network-activate the plugin, each site gets its own settings and log
 * Initial release: site-wide lockdown, REST API blocking, XML-RPC disabling, and failed-login lockout.
 
 == Upgrade Notice ==
+
+= 1.2.5 =
+Brings back the "Settings saved." message on the Private Gate screen. Saved settings were never affected.
 
 = 1.2.4 =
 Private Gate now has its own item in the admin sidebar. The old Settings > Private Gate entry is gone; the screen and every setting on it are unchanged.
